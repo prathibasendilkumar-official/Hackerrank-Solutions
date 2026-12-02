@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-02, 12:04 p.m.
+# Technique   conditional-ladder-grading
+# Time        O(1)
+# Space       O(1)
+# Insight     The program calculates the arithmetic mean of five integer inputs and maps the result to a specific grade category using a descending conditional ladder.
+# Interview   Before: "How would you map a continuous average to discrete letter grades?" After: "I would use a conditional ladder to check thresholds in descending order, ensuring O(1) time complexity while correctly handling the specific grade boundaries defined in the problem."
+# Pitfalls    (1) The grading logic fails if the average is exactly 100, as the code checks for equality before the range-based comparisons.  (2) The code assumes exactly five inputs, which may cause runtime errors if the input stream contains fewer than six lines.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
