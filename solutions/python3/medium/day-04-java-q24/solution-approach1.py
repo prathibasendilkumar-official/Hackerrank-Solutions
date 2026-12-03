@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-03, 11:08 a.m.
+# Technique   iterative-factorial-calculation
+# Time        O(n)
+# Space       O(1)
+# Insight     The algorithm computes the factorial by iteratively multiplying an accumulator variable from one up to the input integer n, while explicitly handling negative inputs as invalid.
+# Interview   Before: "How would you calculate the factorial of a number?" After: "I would use an iterative approach with O(n) time complexity, ensuring that negative inputs are caught as invalid per the problem constraints."
+# Pitfalls    (1) Failing to handle the negative input case as specified in the problem statement.  (2) Using an incorrect range in the loop, such as range(n), which would exclude the input number itself from the product.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
