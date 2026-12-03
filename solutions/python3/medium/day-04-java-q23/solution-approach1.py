@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-03, 11:05 a.m.
+# Technique   divisor-sum-ratio-comparison
+# Time        O(a + b)
+# Space       O(1)
+# Insight     The program determines if two numbers are friendly by comparing the ratio of the sum of their divisors to the numbers themselves.
+# Interview   Before: "How do you check if two numbers share the same abundance?" After: "I calculate the sum of divisors for each number in O(a+b) time and compare their ratios. This approach handles the definition of friendly pairs directly by checking if sum(divisors)/n is equal for both inputs."
+# Pitfalls    (1) Using integer division // instead of floating-point division might cause incorrect results if the abundance ratios are not integers.  (2) The code assumes the input numbers are positive, which may fail if zero or negative integers are provided.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
