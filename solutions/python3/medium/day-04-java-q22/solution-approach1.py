@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-03, 10:42 a.m.
+# Technique   range-iteration-summation
+# Time        O(N)
+# Space       O(1)
+# Insight     The program iterates through the inclusive range [a, b] and accumulates sums into separate variables based on parity, provided both inputs satisfy the constraint 1 < n < 100.
+# Interview   Before: "How would you calculate the sum of even and odd numbers in a range?" After: "I iterate from a to b inclusive, checking parity with the modulo operator. This runs in O(N) time where N is the range size, while strictly enforcing the 1 < n < 100 constraint."
+# Pitfalls    (1) Failing to handle the inclusive range correctly by using range(a, b) instead of range(a, b + 1).  (2) Ignoring the specific constraint that inputs must be strictly between 1 and 100, leading to incorrect 'Invalid Input' handling.  (3) Incorrectly formatting the output string, which requires two decimal places as specified in the sample output.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
