@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-03, 02:06 p.m.
+# Technique   iterative-collatz-simulation
+# Time        O(L) where L is the sequence length
+# Space       O(1)
+# Insight     The algorithm iteratively applies the Collatz transformation rules to the input integer until it reaches one, tracking the total number of transformations performed.
+# Interview   Before: "How would you generate the Collatz sequence for a given integer?" After: "I would use a while loop to apply the parity-based transformation rules until the value reaches one, resulting in O(L) time complexity where L is the sequence length."
+# Pitfalls    (1) Failing to print the initial number before starting the transformation loop.  (2) Incorrectly formatting the final count output as required by the problem statement.  (3) Using integer division instead of standard division, which is necessary to maintain integer values throughout the sequence.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
