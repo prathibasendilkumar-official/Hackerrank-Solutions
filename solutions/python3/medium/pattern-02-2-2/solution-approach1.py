@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-04, 12:03 p.m.
+# Technique   nested-loop-conditional-printing
+# Time        O(n^2)
+# Space       O(1)
+# Insight     The algorithm iterates through an n-by-n grid, printing a border of asterisks when the current row or column index is at the boundary and incrementing a counter for interior cells.
+# Interview   Before: "How would you print a hollow square pattern with an incrementing counter inside?" After: "I used nested loops to check boundary conditions in O(n^2) time, ensuring the counter only increments for interior cells while maintaining O(1) auxiliary space."
+# Pitfalls    (1) Failing to handle the boundary condition where i=1 or i=n results in incorrect asterisk placement.  (2) Incorrectly incrementing the counter v inside the boundary condition blocks instead of only for interior cells.  (3) Using an incorrect range in the nested loops that fails to cover the full n-by-n grid dimensions.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
