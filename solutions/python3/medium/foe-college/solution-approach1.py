@@ -7,6 +7,11 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-06, 12:45 a.m.
+# Technique   conditional-max-comparison
+# Time        O(1)
+# Space       O(1)
+# Insight     The code validates inputs for negativity, checks for equality across all departments, and then identifies all departments matching the maximum placement count using independent conditional checks.
+# Pitfalls    (1) Failing to handle negative inputs as 'Input is Invalid' before performing calculations.  (2) Using an if-elif structure instead of independent if-statements, which would prevent printing multiple departments when they share the same maximum value.  (3) Neglecting the specific requirement to print 'None of the department has got the highest placement' when all three inputs are equal.
 # ──────────────────────────────────────────────────
 
 cse = int(input())
