@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-06, 12:24 a.m.
+# Technique   nested-loop-formatted-printing
+# Time        O(n^2)
+# Space       O(1)
+# Insight     The program prints a triangular pattern of numbers where the i-th row contains i integers, incrementing a global counter and using tab-separated formatting for all but the last element in each row.
+# Interview   Before: "How would you print a triangular sequence of numbers?" After: "I would use nested loops to iterate through rows and columns, printing the incrementing counter with O(n^2) time complexity, ensuring the final column in each row avoids the trailing tab character."
+# Pitfalls    (1) Using standard print instead of f-string formatting fails the requirement to display numbers with leading zeros.  (2) Incorrectly placing the tab character after the last element of each row violates the expected output format.  (3) Miscalculating the range of the inner loop prevents the pattern from correctly displaying i elements per row.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
