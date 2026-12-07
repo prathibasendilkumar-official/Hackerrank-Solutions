@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-07, 02:29 p.m.
+# Technique   linear-scan-vowel-check
+# Time        O(N)
+# Space       O(1)
+# Insight     The algorithm iterates through each character of the input string and increments a counter whenever the character matches any of the ten defined uppercase or lowercase English vowels.
+# Interview   Before: "How would you count vowels in a string?" After: "I iterate through the string once, checking each character against a set of vowels. This O(N) approach handles the 1000-character constraint efficiently by performing a constant-time check for each character."
+# Pitfalls    (1) Failing to account for both uppercase and lowercase vowels as required by the problem statement.  (2) Assuming the input string contains only alphabetic characters, ignoring the possibility of digits or special characters.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT7
