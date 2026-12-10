@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-10, 12:30 p.m.
+# Technique   nested-loop-linear-scan
+# Time        O(n^2)
+# Space       O(n)
+# Insight     The algorithm calculates the span for each day by scanning backwards from the current index until it encounters a price strictly greater than the current price or reaches the beginning of the array.
+# Interview   Before: "I would use a stack to optimize this to O(n)." After: "Given the constraints and the current O(n^2) implementation, I am iterating backwards for each element to find the first greater price, which is sufficient for smaller inputs but inefficient for large datasets."
+# Pitfalls    (1) The O(n^2) time complexity will exceed time limits for large values of n.  (2) The nested loop structure incorrectly assumes that scanning backwards is always optimal for finding the span.  (3) The implementation fails to utilize a monotonic stack to achieve linear time complexity.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
