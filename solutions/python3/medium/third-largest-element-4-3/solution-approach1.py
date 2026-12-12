@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-12, 03:53 p.m.
+# Technique   three-pass-max-search
+# Time        O(N)
+# Space       O(N)
+# Insight     The algorithm identifies the three largest distinct values by performing three separate linear passes over the input array to track the maximum, second maximum, and third maximum values respectively.
+# Interview   Before: "I would sort the array and pick the third element." After: "Sorting takes O(N log N), but we can achieve O(N) by performing three linear passes to find the distinct maximums, which handles the requirement for distinct scores efficiently."
+# Pitfalls    (1) The code fails to handle cases where fewer than three distinct elements exist by returning -1, which is the correct behavior per the problem statement.  (2) The implementation assumes the input array is non-empty, which is consistent with the constraint 1 ≤ N ≤ 10^5.  (3) The logic relies on three separate passes, which is less efficient than a single-pass approach but remains within the O(N) time complexity requirement.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
