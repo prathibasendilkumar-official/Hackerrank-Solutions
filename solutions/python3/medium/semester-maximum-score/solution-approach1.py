@@ -7,6 +7,12 @@
 # Language    python3
 # Status      Accepted
 # Submitted   2026-12-12, 02:20 p.m.
+# Technique   iterative-max-validation
+# Time        O(N)
+# Space       O(N)
+# Insight     The algorithm processes semester marks sequentially, tracking a global invalidity flag to ensure all inputs are validated against the 0-100 range before outputting results.
+# Interview   Before: "How would you handle invalid input ranges while calculating semester maximums?" After: "I would use a boolean flag to track invalid marks during the O(N) input traversal, ensuring that if any mark falls outside the 0-100 range, the program reports the error instead of displaying the maximums."
+# Pitfalls    (1) Failing to account for the requirement that any mark outside the 0-100 range triggers an invalid message instead of the maximum.  (2) Incorrectly assuming the program should stop immediately upon encountering an invalid mark rather than processing all inputs.
 # ──────────────────────────────────────────────────
 
 # Enter your code here. Read input from STDIN. Print output to STDOUT
